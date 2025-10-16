@@ -1,0 +1,90 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-image: url(bg.jpg);
+    height: 70vh;
+    position: relative;
+    z-index: -1.5;
+    justify-content: center;
+}
+nav{
+   margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 150vh;
+   height: 60px;
+    
+}
+nav button{
+
+
+  padding: 5px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.btn1{
+    background-color: red;
+    color: white;
+    padding: 5px 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    font-size: 14px;
+}
+nav span{
+    font-size: 26px;
+    color: red;
+font-weight: bold;
+}
+.main.btns{
+    color: white;
+    border-radius: 20px;
+    padding: 5px;
+}
+.btn{
+    background-color: red;
+    color: white;
+    padding: 5px 50px;
+    font-weight: bold;
+    border-radius: 6px;
+    font-size: 16px;
+    height: 35px;
+    width: 220px;
+}
+.hero{
+    height: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    position: relative;
+    font-size: 1.5rem;
+    gap: 5px;
+    
+}
+
+.mail{
+width: 220px;
+height: 50px;
+    justify-content: center;
+    background-color: rgba(23,23,23,0.4);
+    
+}
+.hero:first-child{
+    font-weight: 900;
+    font-size: 48px;
+}
+.bodySection{
+    height: 3px;
+    background-color: grey;
+}
